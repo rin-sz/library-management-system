@@ -52,7 +52,7 @@ ISBNを使用してOpenBDAPIから書籍情報を自動取得し、保管場所�
 ## 使用技術
 | 分類 | 内容 |
 |------|------|
-| バックエンド   | Python3.13.13/Django5.2.16 |
+| バックエンド   | Python3.13.13/Django5.2.20 |
 | フロントエンド | HTML/Bootstrap5/HTMX1.9.10 |
 | データベース   | SQLite3 |
 | 外部API | OpenBDAPI |
